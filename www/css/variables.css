@@ -1,0 +1,2 @@
+/* Colors come from js/themes.js. These names map the app's styles onto its variables. */
+:root{--text:var(--tx);--muted:var(--mu);--accent:var(--ink);--line:var(--bd);--lav:var(--soft);--blush:var(--soft);--shadow:var(--sh);--r:24px;--serif:Georgia,'Times New Roman',serif}

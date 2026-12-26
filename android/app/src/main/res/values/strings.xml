@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">LunaBloom</string>
+    <string name="title_activity_main">LunaBloom</string>
+    <string name="package_name">com.lunabloom.app</string>
+    <string name="custom_url_scheme">com.lunabloom.app</string>
+</resources>
